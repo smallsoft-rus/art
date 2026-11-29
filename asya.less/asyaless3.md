@@ -25,7 +25,7 @@
 
 Этюд, 2019
 
-<https://vk.com/wall-149859040?offset=780&own=1&z=photo-149859040_457239870%2Fe06e6f6bb0f4c0dcb6>
+<https://vk.ru/wall-149859040_699>
 
 Жанр: Портрет
 
@@ -33,7 +33,7 @@
 
 Портрет одногруппницы, 2019
 
-<https://vk.com/wall-149859040?offset=780&own=1&z=photo-149859040_456239407%2Faf284477419bd25b76>
+<https://vk.ru/wall-149859040_257>
 
 Жанр: Портрет
 
@@ -71,6 +71,17 @@
 
 Тип: Рисунок  
 Жанр: Портрет
+
+![Портрет преподавателя](https://sun9-55.vkuserphoto.ru/s/v1/ig2/E6LmGfWOiOHwieOjE-2Z-BiLs1jQ_MszQDiY8am-4YxzEYJonJgpJIvYqAapKVG6EnHbyA1POP81E7etG_Yjaz-H.jpg?quality=96&as=32x34,48x51,72x77,108x115,160x170,240x255,360x383,480x510,540x574,640x680,720x765,1016x1080&from=bu&u=FXydiASZmtbBxwJRki2j_0yx2YehrZXZK1BLGvODBPo&cs=1016x0)
+
+Портрет преподавателя, 2016
+
+<https://vk.ru/wall-149859040_1240>
+
+Тип: Рисунок  
+Жанр: Портрет
+
+Анастасия: "В 16 лет рисовала преподавателя по практике. Великолепная женщина, всегда была со мной, когда я не могла добиться понимания от других"
 
 ![](TahiEsgTETY.jpg)
 
