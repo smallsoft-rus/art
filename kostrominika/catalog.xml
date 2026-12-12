@@ -50,6 +50,73 @@
   </item>
   <item>
     <metadata>
+      <title>В воспоминания</title>
+      <date>2023</date>
+      <type>drawing</type>
+      <source>https://vk.ru/wall-4891369_7797</source>
+      <genre>architectural landscape</genre>
+      <medium>Бумага, карандаш</medium>
+      <notes></notes>
+    </metadata>
+    <file name="2023_kxBoc3O57YgK24YE.jpg" />
+    <events>
+      <event type="exhibition" date="2023">
+        <name>Выставка студенческих работ "60 мгновений лета"</name>
+        <URL>https://vk.com/wall-4891369_7782</URL>
+        <location name="ФХО НТГСПИ" />
+      </event>
+    </events>
+  </item>
+  <item>
+    <metadata>
+      <title>Свежее утро</title>
+      <date>2023</date>
+      <type>painting</type>
+      <source>https://vk.ru/wall-4891369_7797</source>
+      <genre>cityscape</genre>
+      <medium>Бумага, акварель</medium>
+      <notes></notes>
+    </metadata>
+    <file name="2023_7Y6ekQx1OW8YmJqX3Nw.jpg" />
+    <subjects>
+      <subject type="identification">
+        <name>Наблюдательная башня</name>
+        <URL>https://museum-nt.ru/content/visit/museum/museum.php?ELEMENT_ID=125</URL>
+        <location name="Лисья Гора">
+          <place>Нижний Тагил</place>
+          <pos>57.8995942 59.946878</pos>
+        </location>
+      </subject>
+    </subjects>
+    <events>
+      <event type="exhibition" date="2023">
+        <name>Выставка студенческих работ "60 мгновений лета"</name>
+        <URL>https://vk.com/wall-4891369_7782</URL>
+        <location name="ФХО НТГСПИ" />
+      </event>
+    </events>
+  </item>
+  <item>
+    <metadata>
+      <title>Напекло</title>
+      <date>2023</date>
+      <type>painting</type>
+      <source>https://vk.ru/wall-4891369_7797</source>
+      <genre>landscape</genre>
+      <medium>Бумага, гуашь</medium>
+      <notes></notes>
+    </metadata>
+    <file name="2023_Napeklo.jpg" />
+    <events>
+      <event type="exhibition" date="2023">
+        <name>Выставка студенческих работ "60 мгновений лета"</name>
+        <URL>https://vk.com/wall-4891369_7782</URL>
+        <location name="ФХО НТГСПИ" />
+      </event>
+    </events>
+  </item>
+  <item>
+    <metadata>
       <title>Надвигающаяся туча, съедающая дальний путь</title>
       <date>2022</date>
       <type>digital art</type>
