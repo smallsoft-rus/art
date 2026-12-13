@@ -9,14 +9,19 @@
   </author>
   <files>
     <file name="lZdhvfmPvWI.jpg" purpose="frontPortrait" />
-    <file name="OfpzY4Fjt20.jpg" title="Рабочее место" />
-    <file name="r1AQqRcFSTk.jpg" title="На пленэре" />
-    <file name="WpsCTOJHWn4.jpg" title="На педагогической практике" />
+    <file name="OfpzY4Fjt20.jpg" title="Рабочее место">
+      <author>Овчинникова А. А.</author>
+      <source>https://vk.ru/wall-149859040_538</source>
+    </file>
+    <file name="r1AQqRcFSTk.jpg" title="На пленэре">
+      <source>https://vk.ru/photo-149859040_456239541</source>
+    </file>
+    <file name="WpsCTOJHWn4.jpg" title="На педагогической практике">
+      <source>https://vk.ru/wall-149859040_911</source>
+    </file>
     <file name="pt2_67453870477055225.jpg" title="На рабочем месте" />
   </files>
-  <externalLinks>
-    <link title="Черновик биографии" URL="bio.md" />
-  </externalLinks>
+  <document title="Черновик биографии" filename="bio.md" format="markdown" />
   <item>
     <metadata>
       <title>Крымский залив</title>
