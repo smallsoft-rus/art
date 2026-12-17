@@ -6,15 +6,20 @@
     <birthPlace>Нижний Тагил</birthPlace>
     <vkPage>club224151515</vkPage>
   </author>
-  <externalLinks>
-    <link title="Черновик биографии" URL="bio.md" />
-  </externalLinks>
+  <document title="Черновик биографии" filename="bio.md" format="markdown" />
   <files>
     <file name="jztQoAg1RbE.jpg" purpose="frontPortrait" />
-    <file name="UhrRVYYOop0aEOe.jpg" title="На концерте, 2021" />
-    <file name="2023_1.jpg" title="На пленэре, 2023" />
-    <file name="jxieVj7TBPY.jpg" title="С Анастасией Арнаутовой в Краснотурьинске, 2024" />
-    <file name="2025-09-13.jpg" title="За работой, 2025" />
+    <file name="UhrRVYYOop0aEOe.jpg" title="На концерте, 2021">
+      <source>https://vk.ru/album-153734812_281185435</source>
+    </file>
+    <file name="2023_1.jpg" title="На пленэре, 2023">
+      <author>Арнаутова А. А.</author>
+      <source>https://www.youtube.com/watch?v=8A0ScOMRgq0</source>
+    </file>
+    <file name="2025-09-13.jpg" title="За работой, 2025">
+      <author>Чуракова В. В.</author>
+      <source>https://vk.ru/clip384086272_456239179</source>
+    </file>
   </files>
   <item>
     <metadata>
