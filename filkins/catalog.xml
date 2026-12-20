@@ -4,6 +4,7 @@
     <displayName>Франт Анна</displayName>
     <birthDate>Апрель 1989</birthDate>
     <birthPlace>Нижний Тагил</birthPlace>
+    <occupation>Художница, директор галереи</occupation>
     <signature>Франт</signature>
     <vkPage>anna9frant</vkPage>
   </author>
@@ -14,9 +15,7 @@
     <file name="RC8FQUJA-2HWA.jpg" title="На просмотре" />
     <file name="VKXevOLz0fv0gt.jpg" title="С группой The Beavers" />
   </files>
-  <externalLinks>
-    <link title="Черновик биографии" URL="bio.md" />
-  </externalLinks>
+  <document title="Черновик биографии" filename="bio.md" format="markdown" />
   <item>
     <metadata>
       <title>Точка сборки</title>
