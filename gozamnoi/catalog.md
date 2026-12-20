@@ -3,6 +3,7 @@
 ![Портрет](portrait.jpg)
 
 Дата рождения: Май 2004  
+Род занятий: Художница, тату-мастер  
 Страница в интернете: <https://t.me/s/gozamnoi>  
 Страница ВКонтакте: [a.fedenyova](https://vk.com/a.fedenyova)  
 
