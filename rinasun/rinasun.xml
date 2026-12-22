@@ -10,16 +10,17 @@
   </author>
   <files>
     <file name="yISCBHgZbTs.jpg" purpose="frontPortrait" />
-    <file name="Iv1NFGBpjmY.jpg" title="На выставке" />
-    <file name="7i0G3nX1CHc2DE2gotm.jpg" title="На ярмарке со своими изделиями" />
-    <file name="W2ylnomKY6gJRtTbF.jpg" title="На просмотре, 2024" />
-    <file name="DVX8Q9VOgF45QI.jpg" title="На практике в детском лагере, 2024" />
-    <file name="J986RKfQSKMZ.jpg" title="Сумка работы Ирины, 2025" />
-    <file name="0XkMOi3P75SXA8I0j8V8.jpg" title="В Арт-кластере &quot;Таврида&quot;, 2025" />
+    <file name="Iv1NFGBpjmY.jpg" title="На выставке, 2022">
+      <source>https://vk.ru/wall-79794560_6958</source>
+    </file>
+    <file name="7i0G3nX1CHc2DE2gotm.jpg" title="На ярмарке со своими изделиями, 2022">
+      <source>https://vk.ru/wall-79794560_6884</source>
+    </file>
+    <file name="0XkMOi3P75SXA8I0j8V8.jpg" title="В Арт-кластере &quot;Таврида&quot;, 2025">
+      <source>https://vk.ru/wall177327870_7620</source>
+    </file>
   </files>
-  <externalLinks>
-    <link title="Черновик биографии" URL="bio.md" />
-  </externalLinks>
+  <document title="Черновик биографии" filename="bio.md" format="markdown" />
   <item>
     <metadata>
       <title>Стреляй в меня</title>
