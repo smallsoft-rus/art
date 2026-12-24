@@ -1,5 +1,7 @@
 # Каранина Ирина Дмитриевна
 
+![](2026_LPFZZDE49Elohqxw.jpg)
+
 Страницы в интернете:
 - https://vk.com/rinsun2033
 - https://vk.com/anarho_punk8grop
